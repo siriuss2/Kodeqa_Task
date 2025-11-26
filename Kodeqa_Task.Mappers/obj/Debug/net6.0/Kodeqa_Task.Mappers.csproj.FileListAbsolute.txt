@@ -1,0 +1,17 @@
+C:\Users\Dragan\Desktop\Kodeqa_Task\Kodeqa_Task.Mappers\bin\Debug\net6.0\Kodeqa_Task.Mappers.deps.json
+C:\Users\Dragan\Desktop\Kodeqa_Task\Kodeqa_Task.Mappers\bin\Debug\net6.0\Kodeqa_Task.Mappers.dll
+C:\Users\Dragan\Desktop\Kodeqa_Task\Kodeqa_Task.Mappers\bin\Debug\net6.0\Kodeqa_Task.Mappers.pdb
+C:\Users\Dragan\Desktop\Kodeqa_Task\Kodeqa_Task.Mappers\bin\Debug\net6.0\Kodeqa_Task.DomainModels.dll
+C:\Users\Dragan\Desktop\Kodeqa_Task\Kodeqa_Task.Mappers\bin\Debug\net6.0\Kodeqa_Task.DTOs.dll
+C:\Users\Dragan\Desktop\Kodeqa_Task\Kodeqa_Task.Mappers\bin\Debug\net6.0\Kodeqa_Task.DomainModels.pdb
+C:\Users\Dragan\Desktop\Kodeqa_Task\Kodeqa_Task.Mappers\bin\Debug\net6.0\Kodeqa_Task.DTOs.pdb
+C:\Users\Dragan\Desktop\Kodeqa_Task\Kodeqa_Task.Mappers\obj\Debug\net6.0\Kodeqa_Task.Mappers.csproj.AssemblyReference.cache
+C:\Users\Dragan\Desktop\Kodeqa_Task\Kodeqa_Task.Mappers\obj\Debug\net6.0\Kodeqa_Task.Mappers.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Dragan\Desktop\Kodeqa_Task\Kodeqa_Task.Mappers\obj\Debug\net6.0\Kodeqa_Task.Mappers.AssemblyInfoInputs.cache
+C:\Users\Dragan\Desktop\Kodeqa_Task\Kodeqa_Task.Mappers\obj\Debug\net6.0\Kodeqa_Task.Mappers.AssemblyInfo.cs
+C:\Users\Dragan\Desktop\Kodeqa_Task\Kodeqa_Task.Mappers\obj\Debug\net6.0\Kodeqa_Task.Mappers.csproj.CoreCompileInputs.cache
+C:\Users\Dragan\Desktop\Kodeqa_Task\Kodeqa_Task.Mappers\obj\Debug\net6.0\Kodeqa_Task.Mappers.csproj.CopyComplete
+C:\Users\Dragan\Desktop\Kodeqa_Task\Kodeqa_Task.Mappers\obj\Debug\net6.0\Kodeqa_Task.Mappers.dll
+C:\Users\Dragan\Desktop\Kodeqa_Task\Kodeqa_Task.Mappers\obj\Debug\net6.0\refint\Kodeqa_Task.Mappers.dll
+C:\Users\Dragan\Desktop\Kodeqa_Task\Kodeqa_Task.Mappers\obj\Debug\net6.0\Kodeqa_Task.Mappers.pdb
+C:\Users\Dragan\Desktop\Kodeqa_Task\Kodeqa_Task.Mappers\obj\Debug\net6.0\ref\Kodeqa_Task.Mappers.dll

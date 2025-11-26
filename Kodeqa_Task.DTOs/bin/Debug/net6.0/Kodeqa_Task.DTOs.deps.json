@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v6.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v6.0": {
+      "Kodeqa_Task.DTOs/1.0.0": {
+        "runtime": {
+          "Kodeqa_Task.DTOs.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "Kodeqa_Task.DTOs/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

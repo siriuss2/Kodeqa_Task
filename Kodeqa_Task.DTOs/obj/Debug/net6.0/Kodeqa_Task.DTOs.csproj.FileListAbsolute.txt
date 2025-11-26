@@ -1,0 +1,11 @@
+C:\Users\Dragan\Desktop\Kodeqa_Task\Kodeqa_Task.DTOs\bin\Debug\net6.0\Kodeqa_Task.DTOs.deps.json
+C:\Users\Dragan\Desktop\Kodeqa_Task\Kodeqa_Task.DTOs\bin\Debug\net6.0\Kodeqa_Task.DTOs.dll
+C:\Users\Dragan\Desktop\Kodeqa_Task\Kodeqa_Task.DTOs\bin\Debug\net6.0\Kodeqa_Task.DTOs.pdb
+C:\Users\Dragan\Desktop\Kodeqa_Task\Kodeqa_Task.DTOs\obj\Debug\net6.0\Kodeqa_Task.DTOs.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Dragan\Desktop\Kodeqa_Task\Kodeqa_Task.DTOs\obj\Debug\net6.0\Kodeqa_Task.DTOs.AssemblyInfoInputs.cache
+C:\Users\Dragan\Desktop\Kodeqa_Task\Kodeqa_Task.DTOs\obj\Debug\net6.0\Kodeqa_Task.DTOs.AssemblyInfo.cs
+C:\Users\Dragan\Desktop\Kodeqa_Task\Kodeqa_Task.DTOs\obj\Debug\net6.0\Kodeqa_Task.DTOs.csproj.CoreCompileInputs.cache
+C:\Users\Dragan\Desktop\Kodeqa_Task\Kodeqa_Task.DTOs\obj\Debug\net6.0\Kodeqa_Task.DTOs.dll
+C:\Users\Dragan\Desktop\Kodeqa_Task\Kodeqa_Task.DTOs\obj\Debug\net6.0\refint\Kodeqa_Task.DTOs.dll
+C:\Users\Dragan\Desktop\Kodeqa_Task\Kodeqa_Task.DTOs\obj\Debug\net6.0\Kodeqa_Task.DTOs.pdb
+C:\Users\Dragan\Desktop\Kodeqa_Task\Kodeqa_Task.DTOs\obj\Debug\net6.0\ref\Kodeqa_Task.DTOs.dll

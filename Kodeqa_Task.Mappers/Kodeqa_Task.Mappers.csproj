@@ -1,0 +1,14 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net6.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\Kodeqa_Task.DomainModels\Kodeqa_Task.DomainModels.csproj" />
+    <ProjectReference Include="..\Kodeqa_Task.DTOs\Kodeqa_Task.DTOs.csproj" />
+  </ItemGroup>
+
+</Project>

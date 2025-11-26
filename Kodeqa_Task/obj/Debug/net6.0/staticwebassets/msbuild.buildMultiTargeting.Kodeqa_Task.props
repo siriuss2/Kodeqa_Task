@@ -1,0 +1,3 @@
+﻿<Project>
+  <Import Project="..\build\Kodeqa_Task.props" />
+</Project>

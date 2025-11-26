@@ -1,0 +1,17 @@
+C:\Users\Dragan\Desktop\Kodeqa_Task\Kodeqa_Task.DataAccess\bin\Debug\net6.0\Kodeqa_Task.DataAccess.deps.json
+C:\Users\Dragan\Desktop\Kodeqa_Task\Kodeqa_Task.DataAccess\bin\Debug\net6.0\Kodeqa_Task.DataAccess.runtimeconfig.json
+C:\Users\Dragan\Desktop\Kodeqa_Task\Kodeqa_Task.DataAccess\bin\Debug\net6.0\Kodeqa_Task.DataAccess.dll
+C:\Users\Dragan\Desktop\Kodeqa_Task\Kodeqa_Task.DataAccess\bin\Debug\net6.0\Kodeqa_Task.DataAccess.pdb
+C:\Users\Dragan\Desktop\Kodeqa_Task\Kodeqa_Task.DataAccess\bin\Debug\net6.0\Kodeqa_Task.DomainModels.dll
+C:\Users\Dragan\Desktop\Kodeqa_Task\Kodeqa_Task.DataAccess\bin\Debug\net6.0\Kodeqa_Task.DomainModels.pdb
+C:\Users\Dragan\Desktop\Kodeqa_Task\Kodeqa_Task.DataAccess\obj\Debug\net6.0\Kodeqa_Task.DataAccess.csproj.AssemblyReference.cache
+C:\Users\Dragan\Desktop\Kodeqa_Task\Kodeqa_Task.DataAccess\obj\Debug\net6.0\Kodeqa_Task.DataAccess.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Dragan\Desktop\Kodeqa_Task\Kodeqa_Task.DataAccess\obj\Debug\net6.0\Kodeqa_Task.DataAccess.AssemblyInfoInputs.cache
+C:\Users\Dragan\Desktop\Kodeqa_Task\Kodeqa_Task.DataAccess\obj\Debug\net6.0\Kodeqa_Task.DataAccess.AssemblyInfo.cs
+C:\Users\Dragan\Desktop\Kodeqa_Task\Kodeqa_Task.DataAccess\obj\Debug\net6.0\Kodeqa_Task.DataAccess.csproj.CoreCompileInputs.cache
+C:\Users\Dragan\Desktop\Kodeqa_Task\Kodeqa_Task.DataAccess\obj\Debug\net6.0\Kodeqa_Task.DataAccess.csproj.CopyComplete
+C:\Users\Dragan\Desktop\Kodeqa_Task\Kodeqa_Task.DataAccess\obj\Debug\net6.0\Kodeqa_Task.DataAccess.dll
+C:\Users\Dragan\Desktop\Kodeqa_Task\Kodeqa_Task.DataAccess\obj\Debug\net6.0\refint\Kodeqa_Task.DataAccess.dll
+C:\Users\Dragan\Desktop\Kodeqa_Task\Kodeqa_Task.DataAccess\obj\Debug\net6.0\Kodeqa_Task.DataAccess.pdb
+C:\Users\Dragan\Desktop\Kodeqa_Task\Kodeqa_Task.DataAccess\obj\Debug\net6.0\Kodeqa_Task.DataAccess.genruntimeconfig.cache
+C:\Users\Dragan\Desktop\Kodeqa_Task\Kodeqa_Task.DataAccess\obj\Debug\net6.0\ref\Kodeqa_Task.DataAccess.dll
